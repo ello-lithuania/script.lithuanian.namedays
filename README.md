@@ -19,4 +19,4 @@ Download the zip file from the [releases](https://github.com/ello-lithuania/scri
 
 ## Licence
 
-GPL-3.0-or-later. The calendar comes from [lietuviski-vardadieniai](https://github.com/ello-lithuania/lietuviski-vardadieniai). It is also online, in Lithuanian, at [dovanasuvardu.lt](https://dovanasuvardu.lt/vardadieniai/).
+GPL-3.0-or-later. The calendar comes from [lietuviski-vardadieniai](https://github.com/ello-lithuania/lietuviski-vardadieniai) (CC BY-SA 4.0). It is also online, in Lithuanian, at [dovanasuvardu.lt](https://dovanasuvardu.lt/vardadieniai/).
