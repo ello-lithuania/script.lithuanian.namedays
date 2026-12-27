@@ -11,7 +11,7 @@ from resources.lib import namedays
 
 def main():
     addon = xbmcaddon.Addon()
-    if not addon.getSettingBool('notify'):
+    if not addon.getSettings().getBool('notify'):
         return
     names = namedays.names_on(namedays.load(), datetime.date.today())
     # Give the home screen a moment to appear, but stop at once when Kodi is closing.
